@@ -24,7 +24,7 @@ taffy = { version = "0.6", features = ["grid", "flexbox"] }
 
 # Text shaping and fonts (pure Rust)
 rustybuzz = "0.14"
-fontdue = "0.7"
+fontdue = "0.9"
 
 # Networking (for font downloads)
 reqwest = { version = "0.12", features = ["blocking", "rustls-tls"], default-features = false }
